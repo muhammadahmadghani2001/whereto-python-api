@@ -1,2 +1,6 @@
 venv
 config.py
+__pycache__
+images
+config.bat
+node_modules
